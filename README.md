@@ -6,6 +6,9 @@
 
 ---
 
+## Project Demo & Circuit Media
+- [View Video Demo & Circuit Photos (Google Drive)](https://drive.google.com/drive/folders/1Ij1fTIiqm9hJNQpsS_9rTJUP9RQGHTuz?usp=sharing)
+
 ## Project Description
 
 This project is an embedded system that monitors the temperature of a freshwater aquarium, alerts the user when the temperature goes out of the safe range, and reminds the user to feed the fish on a daily schedule. It is built on an Arduino Mega 2560 and uses a DHT11 temperature/humidity sensor, a DS1307 real-time clock, an LCD screen, four LEDs, three push buttons, a passive buzzer, and two 10K potentiometers.
