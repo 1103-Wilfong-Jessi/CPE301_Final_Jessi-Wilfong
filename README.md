@@ -41,9 +41,9 @@ Maintaining a healthy freshwater aquarium requires consistent temperature and fe
 | 220Ω resistors | 4 | Current limiting for LEDs |
 | Breadboard + jumper wires | 41 | Creating the project |
 
-### Pin Map (Arduino Mega 2560)
+### Pin Map
 
-| Component | Signal | Mega Pin |
+| Component | Signal | Pin |
 | :--- | :--- | :--- |
 | Green LED (IDLE) | anode | 9 (PH6) |
 | Red LED (HOT) | anode | 10 (PB4) |
@@ -61,7 +61,7 @@ Maintaining a healthy freshwater aquarium requires consistent temperature and fe
 
 ---
 
-#### Software
+## Software
 
 ### Libraries
 
