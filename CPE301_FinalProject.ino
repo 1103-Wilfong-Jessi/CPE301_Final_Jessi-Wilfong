@@ -1,4 +1,4 @@
-//CPE 301_Final Project_Automated Freshwater Aquarium
+//CPE 301_Final Project_Automated Freshwater Aquarium Controller
 //Author: Jessi Wilfong_Team 10
 
 #include <Wire.h>
@@ -15,8 +15,8 @@ RTC_DS1307 rtc;
 DHT dht(DHTPIN, DHTTYPE);
 
 // >>> CHANGE FEED TIME HERE <<<
-const int FEED_HOUR = 17;
-const int FEED_MIN  = 5;
+const int FEED_HOUR = 12;
+const int FEED_MIN  = 0;
 
 const float TEMP_SET   = 23.9; //In Fahrenheit it is 75.02
 const float HOT_LIMIT  = 28.9; //In Fahrenheit it is 84.02
@@ -41,6 +41,7 @@ volatile unsigned long lastStartMs = 0;
 #define BTN_RESET_READ (PINE & (1 << PE5))
 #define BTN_OFF_READ   (PINA & (1 << PA0))
 
+//Time to show when the time is logged to the monitor
 unsigned long lastLogMs = 0;
 const unsigned long LOG_INTERVAL = 20000UL;
 unsigned long lastFeedCheckMs = 0;
