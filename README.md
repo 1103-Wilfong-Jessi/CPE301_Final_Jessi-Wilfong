@@ -7,7 +7,7 @@
 ---
 
 ## Project Demo & Circuit Media
-- [View Video Demo & Circuit Photos (Google Drive)](https://drive.google.com/drive/folders/1Ij1fTIiqm9hJNQpsS_9rTJUP9RQGHTuz?usp=sharing)
+- [Video Demo(Google Drive)](https://drive.google.com/drive/folders/1Ij1fTIiqm9hJNQpsS_9rTJUP9RQGHTuz?usp=sharing)
 
 ## Project Description
 
@@ -42,7 +42,8 @@ Maintaining a healthy freshwater aquarium requires consistent temperature and fe
 | Passive buzzer | 1 | Feeding alarm |
 | 10K potentiometer | 2 | Simulated temperature input for demonstration and 1 for controlling visibility on LCD |
 | 220Ω resistors | 4 | Current limiting for LEDs |
-| Breadboard + jumper wires | 41 | Creating the project |
+| Jumper wires | 42 | To wire the components together |
+| Breadboard | 1 | Holds the wiring, buttons, LEDs, and potentiometers |
 
 ### Pin Map
 
