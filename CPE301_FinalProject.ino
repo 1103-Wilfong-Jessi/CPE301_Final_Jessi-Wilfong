@@ -42,8 +42,9 @@ volatile unsigned long lastStartMs = 0;
 #define BTN_OFF_READ   (PINA & (1 << PA0))
 
 //Time to show when the time is logged to the monitor
+// >>> The LOG_INTERVAL was changed to 2000UL for the video/tests <<<
 unsigned long lastLogMs = 0;
-const unsigned long LOG_INTERVAL = 20000UL;
+const unsigned long LOG_INTERVAL = 60000UL;
 unsigned long lastFeedCheckMs = 0;
 const unsigned long FEED_CHECK_INTERVAL = 2000UL;
 
